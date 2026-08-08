@@ -49,3 +49,4 @@ CodeAlpha_CreditScoringModel/
 ### Author
 Pradyothan K.# CodeAlpha_CreditScoringModel
 # CodeAlpha_HandwrittenCharacterRecognition
+# CodeAlpha_HandwrittenCharacterRecognition
