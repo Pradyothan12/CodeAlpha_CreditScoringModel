@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Credit Scoring Model</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Credit Scoring Model</h1>
+
+<form action="/predict" method="POST">
+
+<label>Age</label>
+<input type="number" name="age" required>
+
+<label>Credit Amount</label>
+<input type="number" name="credit_amount" required>
+
+<label>Loan Duration (Months)</label>
+<input type="number" name="month_duration" required>
+
+<label>Housing</label>
+<select name="housing">
+    <option value="own">Own</option>
+    <option value="rent">Rent</option>
+    <option value="free">Free</option>
+</select>
+
+<label>Job</label>
+<select name="job">
+    <option value="skilled">Skilled</option>
+    <option value="unskilled resident">Unskilled Resident</option>
+    <option value="highly skilled">Highly Skilled</option>
+</select>
+
+<button type="submit">Predict Credit Risk</button>
+
+</form>
+
+{% if prediction %}
+
+<div class="result">
+<h2>{{ prediction }}</h2>
+</div>
+
+{% endif %}
+
+</div>
+
+</body>
+</html>
